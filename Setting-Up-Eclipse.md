@@ -4,7 +4,7 @@ Generally, I like to setup Eclipse from bare-bones, to avoid unnecessary plug-in
 
 Download the [latest version](http://download.eclipse.org/eclipse/downloads/#PlatformRuntime) under "Downloads" (Click version -> Runtime Binaries -> Select OS). This installs Eclipse without any plug-ins by default, allowing greater customization
 After downloading, install the following via the update site installation method (Help -> Install New Software). The below is of the format (Update Site -> Group -> Feature)
-- (Eclipse Release Name, ex: Oxygen)
+- (Eclipse Release Name, ex: 2024-12)
   - Collaboration
     - Eclipse Git Team Provider
   - General Purpose Tools
