@@ -6,8 +6,10 @@ Download the [latest version](http://download.eclipse.org/eclipse/downloads/#Pla
 After downloading, install the following via the update site installation method (Help -> Install New Software). The below is of the format (Update Site -> Group -> Feature)
 - (Eclipse Release Name, ex: 2024-12)
   - Collaboration
-    - Eclipse Git Team Provider
+    - Git Integration for Eclipse
+    - Git Integration for Eclipse - GitFlow Support
   - General Purpose Tools
+    - Buildship: Eclipse Plug-ins for Gradle
     - Marketplace Client
   - Programming Languages
     - Eclipse Java Development Tools
@@ -19,7 +21,7 @@ After downloading, install the following via the update site installation method
     - JST Server Adapters
     - JST Server Adapters Extensions
 
-Finally, install the "Buildship Gradle Integration" Plug-in and "Test NG" plug-in via Eclipse Marketplace
+Finally, install the "Test NG" plug-in via Eclipse Marketplace
 
 # Configuration Customization
 
@@ -59,4 +61,10 @@ These edits do the following:
 - `-Dorg.eclipse.swt.browser.DefaultType=webkit` && `-Dorg.eclipse.swt.browser.UseWebKitGTK=true`
   - The two above together prevent errors when using the Markdown plug-in to preview *.md files
 
+# Final Steps
+
 Finally, setup JDK bindings
+
+# (Optional)
+
+I personally wanted better template functionality, so I helped create a [plug-in](https://github.com/StarChart-Labs/eclipse-dynamic-templates) for it, which I add to new installations
